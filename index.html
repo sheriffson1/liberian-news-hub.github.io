@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liberian News Hub</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Auth0 SPA SDK -->
+  <script src="https://cdn.auth0.com/js/auth0-spa-js/2.0/auth0-spa-js.production.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="logo">Liberian News Hub</div>
+    <nav class="nav-links">
+      <a href="news.html">News</a>
+      <a href="opinion.html">Opinion</a>
+      <a href="forums.html">Forums</a>
+      <a href="events.html">Events</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="auth-buttons">
+      <button id="btn-login">Log In</button>
+      <button id="btn-logout" hidden>Log Out</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Stay Connected with Liberia</h1>
+      <button id="subscribe-btn">Subscribe</button>
+    </section>
+
+    <section class="carousel" id="news-carousel">
+      <!-- JavaScript will populate latest news items here -->
+    </section>
+
+    <section class="quick-links">
+      <a href="opinion.html">Opinion</a>
+      <a href="forums.html">Forums</a>
+      <a href="events.html">Events</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Liberian News Hub | <a href="privacy.html">Privacy</a> | <a href="terms.html">Terms</a>
+  </footer>
+
+  <!-- Newsletter Modal -->
+  <div id="modal-overlay" class="modal-overlay" hidden>
+    <div class="modal">
+      <h2>Subscribe to Our Newsletter</h2>
+      <form id="newsletter-form">
+        <input type="email" id="email" placeholder="Your email address" required />
+        <button type="submit">Subscribe</button>
+      </form>
+      <button id="modal-close">Close</button>
+    </div>
+  </div>
+</body>
+</html>
